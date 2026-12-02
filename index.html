@@ -12,20 +12,20 @@
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fira+Sans+Extra+Condensed:wght@500;600;700&family=Fira+Sans:wght@400;500;600&subset=cyrillic&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fira+Sans+Extra+Condensed:wght@400;500&family=Fira+Sans:wght@300;400;500&subset=cyrillic&display=swap" rel="stylesheet">
 <style>
 :root{--bg:#0d0d0d;--bg2:#151515;--ink:#ece8e1;--muted:#9b968d;--line:#2a2927;--accent:#c4292f;--wa:#ece8e1}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:72px}
-body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.55 'Fira Sans',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+body{margin:0;background:var(--bg);color:var(--ink);font:300 17px/1.55 'Fira Sans',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
 img{display:block;max-width:100%}
 a{color:inherit}
 .wrap{width:min(1160px,100% - 40px);margin:0 auto}
-h1,h2,h3{font-family:'Fira Sans Extra Condensed','Arial Narrow',sans-serif;font-weight:700;letter-spacing:.04em;margin:0}
-.eyebrow{font:600 14px/1 'Fira Sans',sans-serif;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);margin:0 0 14px}
+h1,h2,h3{font-family:'Fira Sans Extra Condensed','Arial Narrow',sans-serif;font-weight:500;letter-spacing:.04em;margin:0}
+.eyebrow{font:400 14px/1 'Fira Sans',sans-serif;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);margin:0 0 14px}
 h2{font-size:clamp(34px,5vw,56px);line-height:1.04;text-transform:uppercase}
 .lead{color:var(--muted);max-width:620px;margin:16px 0 0}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 28px;border-radius:999px;border:1.5px solid var(--ink);background:var(--ink);color:#0d0d0d;font:600 17px 'Fira Sans',sans-serif;text-decoration:none;cursor:pointer;transition:background .2s,color .2s,transform .2s}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 28px;border-radius:999px;border:1.5px solid var(--ink);background:var(--ink);color:#0d0d0d;font:500 17px 'Fira Sans',sans-serif;text-decoration:none;cursor:pointer;transition:background .2s,color .2s,transform .2s}
 .btn:hover{background:var(--accent);border-color:var(--accent);color:#fff}
 .btn.ghost{background:transparent;color:var(--ink)}
 .btn.ghost:hover{background:var(--ink);border-color:var(--ink);color:#0d0d0d}
@@ -35,8 +35,8 @@ h2{font-size:clamp(34px,5vw,56px);line-height:1.04;text-transform:uppercase}
 header{position:sticky;top:0;z-index:50;background:rgba(13,13,13,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
 .bar{display:flex;align-items:center;justify-content:space-between;height:68px;gap:20px}
 .logo{display:flex;flex-direction:column;align-items:center;text-decoration:none;line-height:1}
-.logo b{font:700 28px/1 'Fira Sans Extra Condensed',sans-serif;letter-spacing:.14em}
-.logo span{font:500 9px/1 'Fira Sans',sans-serif;letter-spacing:.55em;margin-top:3px;padding-left:.55em}
+.logo b{font:500 28px/1 'Fira Sans Extra Condensed',sans-serif;letter-spacing:.14em}
+.logo span{font:400 9px/1 'Fira Sans',sans-serif;letter-spacing:.55em;margin-top:3px;padding-left:.55em}
 nav{display:flex;gap:30px}
 nav a{text-decoration:none;font-size:15px;color:var(--muted);transition:color .2s}
 nav a:hover{color:var(--ink)}
@@ -51,7 +51,7 @@ h1 em{font-style:normal;color:var(--accent)}
 .hero .acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
 .facts{display:flex;flex-wrap:wrap;gap:0;margin:40px 0 0;padding:0;list-style:none;border-top:1px solid var(--line)}
 .facts li{padding:16px 28px 0 0;margin-right:28px}
-.facts b{display:block;font:600 30px/1 'Fira Sans Extra Condensed',sans-serif}
+.facts b{display:block;font:400 30px/1 'Fira Sans Extra Condensed',sans-serif}
 .facts span{font-size:14px;color:var(--muted)}
 .hero-img{position:relative;border-radius:14px;overflow:hidden;aspect-ratio:4/5;background:var(--bg2)}
 .hero-img img{width:100%;height:100%;object-fit:cover}
@@ -75,23 +75,23 @@ section{padding:88px 0}
 /* size picker */
 .pick{display:grid;grid-template-columns:1fr 1fr;gap:48px;margin-top:40px;align-items:start}
 .opts{display:grid;gap:10px}
-.opt{display:flex;justify-content:space-between;align-items:center;gap:16px;width:100%;text-align:left;padding:18px 20px;border:1.5px solid var(--line);border-radius:12px;background:transparent;color:var(--ink);font:500 18px 'Fira Sans',sans-serif;cursor:pointer;transition:border-color .2s,background .2s}
+.opt{display:flex;justify-content:space-between;align-items:center;gap:16px;width:100%;text-align:left;padding:18px 20px;border:1.5px solid var(--line);border-radius:12px;background:transparent;color:var(--ink);font:400 18px 'Fira Sans',sans-serif;cursor:pointer;transition:border-color .2s,background .2s}
 .opt:hover{border-color:#555}
 .opt[aria-pressed="true"]{border-color:var(--accent);background:rgba(196,41,47,.1)}
 .opt small{display:block;color:var(--muted);font-size:14px;margin-top:2px}
-.opt strong{font:600 26px 'Fira Sans Extra Condensed',sans-serif;white-space:nowrap}
+.opt strong{font:400 26px 'Fira Sans Extra Condensed',sans-serif;white-space:nowrap}
 .panel{border:1.5px solid var(--line);border-radius:14px;padding:28px;background:var(--bg)}
 .scale{display:block;width:100%;max-width:340px;height:auto;margin:0 auto}
 .scale .sheet{fill:#1a1918;stroke:#4a4743;stroke-width:1;stroke-dasharray:4 3}
 .scale .mark{fill:rgba(196,41,47,.0);stroke:var(--accent);stroke-width:1.2;transition:all .35s}
-.scale text{fill:var(--muted);font:500 9px 'Fira Sans',sans-serif}
-.price{margin:22px 0 4px;font:600 54px/1 'Fira Sans Extra Condensed',sans-serif}
-.price small{display:block;font-size:16px;color:var(--muted);font-family:'Fira Sans',sans-serif;font-weight:400;margin-top:6px}
+.scale text{fill:var(--muted);font:400 9px 'Fira Sans',sans-serif}
+.price{margin:22px 0 4px;font:400 54px/1 'Fira Sans Extra Condensed',sans-serif}
+.price small{display:block;font-size:16px;color:var(--muted);font-family:'Fira Sans',sans-serif;font-weight:300;margin-top:6px}
 @media (max-width:560px){.scale{max-width:230px}.panel{padding:22px 18px}}
 .pnote{color:var(--muted);font-size:15px;margin:8px 0 22px;min-height:46px}
 .hours{margin:36px 0 0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-top:1px solid var(--line)}
 .hours li{padding:18px 18px 0 0}
-.hours b{display:block;font:600 30px/1 'Fira Sans Extra Condensed',sans-serif}
+.hours b{display:block;font:400 30px/1 'Fira Sans Extra Condensed',sans-serif}
 .hours span{font-size:14px;color:var(--muted)}
 .small{font-size:14px;color:var(--muted);margin-top:18px}
 
@@ -108,7 +108,7 @@ section{padding:88px 0}
 .rev article{border-top:2px solid var(--ink);padding-top:16px}
 .rev p{margin:0 0 14px;font-size:16px}
 .rev footer{background:none;border:0;position:static;font-size:14px;color:var(--muted)}
-.rev .tag{display:block;color:var(--accent);font:600 13px 'Fira Sans',sans-serif;letter-spacing:.12em;text-transform:uppercase;margin-bottom:10px}
+.rev .tag{display:block;color:var(--accent);font:400 13px 'Fira Sans',sans-serif;letter-spacing:.12em;text-transform:uppercase;margin-bottom:10px}
 
 /* find */
 .find{display:grid;grid-template-columns:1fr 1fr;gap:56px}
@@ -166,7 +166,7 @@ footer.main a{color:var(--ink)}
 .cf-cap dl{width:100%;max-width:320px;margin:26px 0 0;font-size:15px}
 .cf-cap dl div{display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-bottom:1px solid var(--line)}
 .cf-cap dt{color:var(--muted)}
-.cf-cap dd{margin:0;font-weight:600}
+.cf-cap dd{margin:0;font-weight:400}
 .cf-cap .note{font-size:13px;color:var(--muted);margin:12px 0 0}
 .cf-cap.swap .sub,.cf-cap.swap h3{animation:cf-fade .35s ease}
 @keyframes cf-fade{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}
